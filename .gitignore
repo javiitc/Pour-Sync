@@ -1,0 +1,9 @@
+# Contexto personal para Claude Code (no se sube)
+CLAUDE.md
+
+# Archivos locales de Claude Code / Alfred (memoria, rutas de esta máquina)
+.claude/*
+# Lo que sí se compartiría si se crea en el futuro
+!.claude/settings.json
+!.claude/agents/
+!.claude/commands/
